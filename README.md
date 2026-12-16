@@ -7,6 +7,7 @@ A collection of hands-on labs I built to practice the daily work of an IT suppor
 | # | Lab | Topics |
 |---|---|---|
 | 01 | [Active Directory Lab](01-active-directory-lab/) | Windows Server 2022, AD DS, DNS, OUs, groups, password reset, account lockout, Group Policy |
+| 02 | [File Shares and NTFS Permissions](02-file-shares-ntfs-lab/) | SMB shares, NTFS permissions, access by department group |
 
 ## Skills demonstrated
 
@@ -14,6 +15,7 @@ A collection of hands-on labs I built to practice the daily work of an IT suppor
 - Active Directory Domain Services and DNS
 - User, group and OU management
 - Group Policy and account lockout policy
+- File sharing and NTFS permissions
 - Basic network troubleshooting (`ping`, `nslookup`, `ipconfig`)
 - Virtualization with VirtualBox on limited hardware
 
