@@ -45,3 +45,7 @@ A help desk lab using GLPI, an open-source IT service management system, install
 ![Computers list](screenshots/14-computers-list.png)
 ![Asset details](screenshots/15-asset-details.png)
 ![Ticket linked to printer](screenshots/16-ticket-linked-asset.png)
+
+## Troubleshooting notes
+- The VM stalled while booting. Resetting it allowed Ubuntu to start.
+- The installer showed CPU soft lockup warnings during security updates on the limited hardware.
