@@ -20,28 +20,28 @@ A help desk lab using GLPI, an open-source IT service management system, install
 ## Screenshots
 
 ### Virtual machine and Ubuntu
-![VM settings](01-vm-settings.png)
-![Port forwarding](02-port-forwarding.png)
-![Ubuntu first login](03-ubuntu-first-login.png)
-![SSH connection](04-ssh-connection.png)
+![VM settings](screenshots/01-vm-settings.png)
+![Port forwarding](screenshots/02-port-forwarding.png)
+![Ubuntu first login](screenshots/03-ubuntu-first-login.png)
+![SSH connection](screenshots/04-ssh-connection.png)
 
 ### Server setup
-![PHP version](05-php-version.png)
-![Database created](06-database-created.png)
-![Apache config test](07-apache-configtest.png)
+![PHP version](screenshots/05-php-version.png)
+![Database created](screenshots/06-database-created.png)
+![Apache config test](screenshots/07-apache-configtest.png)
 
 ### GLPI installation
-![Requirements check 1](08-requirements-check-1.png)
-![Requirements check 2](08-requirements-check-2.png)
-![Dashboard](09-dashboard.png)
-![Users list](10-users-list.png)
+![Requirements check 1](screenshots/08-requirements-check-1.png)
+![Requirements check 2](screenshots/08-requirements-check-2.png)
+![Dashboard](screenshots/09-dashboard.png)
+![Users list](screenshots/10-users-list.png)
 
 ### Tickets
-![Categories](11-categories.png)
-![Tickets list](12-tickets-list.png)
-![Ticket solution](13-ticket-solution.png)
+![Categories](screenshots/11-categories.png)
+![Tickets list](screenshots/12-tickets-list.png)
+![Ticket solution](screenshots/13-ticket-solution.png)
 
 ### Assets
-![Computers list](14-computers-list.png)
-![Asset details](15-asset-details.png)
-![Ticket linked to printer](16-ticket-linked-asset.png)
+![Computers list](screenshots/14-computers-list.png)
+![Asset details](screenshots/15-asset-details.png)
+![Ticket linked to printer](screenshots/16-ticket-linked-asset.png)
